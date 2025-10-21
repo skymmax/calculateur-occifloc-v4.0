@@ -31,9 +31,9 @@ class Fournisseur:
 
 
 fournisseurs = {
-    "IMB": Fournisseur("IMB", {200: 10, 350: 18.5, 600: 27.5}),
+    "Imbretex": Fournisseur("Imbretex", {200: 10, 350: 18.5, 600: 27.5}),
     "SOLS": Fournisseur("SOLS", {150: 10.9, 350: 17.9, 600: 29.9}),
-    "TOP": Fournisseur("TOP", {200: 9.9, 350: 18.5, 600: 27.5}),
+    "TopTex": Fournisseur("TopTex", {200: 9.9, 350: 18.5, 600: 27.5}),
     "MANUEL": None,
 }
 
@@ -77,7 +77,7 @@ def pv_depuis_marge(cout_unit_ht: float, marge_pct: float):
 # =============================
 # UI « comme avant » + DTF multi-logos + édition finale
 # =============================
-st.title("Calculateur Prix Occifloc — DTF intégrée & logos multiples")
+st.title("Calculateur Prix Occifloc")
 
 # --- Fournisseur / port ---
 colF, colMan = st.columns([1, 1])
@@ -512,4 +512,5 @@ with st.expander("📝 Aide rédaction devis (copier-coller)"):
     st.code("Logo non conforme : Retouche/Vectorisation du fichier pour garantir une sortie qualitative (forfait par logo).", language=None)
     st.code("DTF : Impression DTF (livraison incluse) selon la quantité et le format du visuel.", language=None)
     st.code("Port fournisseur : Frais de transport fournisseur liés à la commande.", language=None)
+
 
